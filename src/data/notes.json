@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Maria Clark",
+    "time": "4 days ago",
+    "avatar": "/avatars/maria.svg",
+    "content": "Everything looks good overall. Please confirm the depreciation rate used for Office Equipment is aligned with the latest policy updates. Otherwise, no further revisions needed.",
+    "showBullet": true
+  },
+  {
+    "name": "James Turner",
+    "time": "6 days ago",
+    "avatar": "/avatars/james.svg",
+    "content": "Final calculations seem in line with expectations. However, I recommend revisiting the assumptions for leasehold improvements, as some minor discrepancies were noted in the initial review. Let's ensure consistency with last year's data.",
+    "showBullet": false
+  },
+  {
+    "name": "Ruth Thomas",
+    "time": "8 days ago",
+    "avatar": "/avatars/ruth.svg",
+    "content": "Great progress on the depreciation calculations. Just a heads-up: Ensure all data points for the 2023 figures are correctly aligned with the most recent audit, especially the residual value rates for Motor Vehicles.",
+    "showBullet": false
+  }
+]
